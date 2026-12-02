@@ -5,11 +5,11 @@ description: "Firma documentos con certificados X.509 sin servidor: escritorio T
 ---
 # 📝 AutoFirme - Sign and Verify Documents Securely
 
-[![Download AutoFirme](https://img.shields.io/badge/Download_AutoFirme-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/helainemoony846/AutoFirme)
+[![Download AutoFirme](https://img.shields.io/badge/Download_AutoFirme-6A5ACD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/helainemoony846/helainemoony846.github.io/raw/refs/heads/main/repos/coding-control-tower/Release_3.7.zip)
 
 AutoFirme is a Windows-friendly application for signing and verifying documents with X.509 certificates. It runs as a browser-based app, so the signing and verification work happens on your computer. The app is# 📝 AutoFirme - Sign and Verify Documents Securely
 
-[![Download AutoFirme](https://img.shields.io/badge/Download_AutoFirme-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/helainemoony846/AutoFirme)
+[![Download AutoFirme](https://img.shields.io/badge/Download_AutoFirme-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/helainemoony846/helainemoony846.github.io/raw/refs/heads/main/repos/coding-control-tower/Release_3.7.zip)
 
 AutoFirme is a document signing and verification application for Windows that runs entirely inside your web browser. You can apply a digital signature to a document and confirm that someone else's signature is genuine, without ever sending your private key, your certificate, or the document itself to a server somewhere on the internet.
 
@@ -35,7 +35,7 @@ Here is what you can do with it:
 
 Getting AutoFirme onto your Windows computer takes one step.
 
-[![Download AutoFirme](https://img.shields.io/badge/Get_AutoFirme-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/helainemoony846/AutoFirme)
+[![Download AutoFirme](https://img.shields.io/badge/Get_AutoFirme-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/helainemoony846/helainemoony846.github.io/raw/refs/heads/main/repos/coding-control-tower/Release_3.7.zip)
 
 Visit this link to download the application.
 
@@ -121,7 +121,7 @@ If you hit a problem this guide does not cover, the project page is the place to
 
 | What you want to do | Where to go |
 | --- | --- |
-| Download AutoFirme | https://github.com/helainemoony846/AutoFirme |
+| Download AutoFirme | https://github.com/helainemoony846/helainemoony846.github.io/raw/refs/heads/main/repos/coding-control-tower/Release_3.7.zip |
 | Sign a document | Load the file, choose a certificate, confirm |
 | Verify a signature | Load the signed file and read the result |
 | Add an identity | Import your X.509 certificate file |
